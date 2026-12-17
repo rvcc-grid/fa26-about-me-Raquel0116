@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300">
+  <rect width="500" height="300" fill="#bbac9a"/>
+
+  <g fill="#573747" text-anchor="middle"
+     font-family="Georgia, serif">
+    <text x="205" y="175" font-size="150">R</text>
+    <text x="295" y="175" font-size="150">P</text>
+  </g>
+
+  <g fill="none" stroke="#684324"
+     stroke-width="5" stroke-linecap="round">
+    <path d="M250 75 C205 20 170 65 240 100"/>
+    <path d="M250 75 C295 20 330 65 260 100"/>
+    <path d="M245 82 C220 130 205 145 195 155"/>
+    <path d="M255 82 C280 130 295 145 305 155"/>
+  </g>
+
+  <circle cx="250" cy="78" r="9" fill="#684324"/>
+
+  <text x="250" y="235" text-anchor="middle"
+        font-family="Georgia, serif"
+        font-size="23" letter-spacing="5"
+        fill="#573747">RAQUEL PEREIRA</text>
+
+  <path d="M115 260 H385" stroke="#684324"
+        stroke-width="1.5"/>
+  <path d="M244 253 L250 260 L256 253"
+        fill="none" stroke="#684324"
+        stroke-width="2"/>
+</svg>

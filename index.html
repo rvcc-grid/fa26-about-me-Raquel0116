@@ -4,78 +4,165 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Raquel's About Me & Music Picks</title>
-
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="images/css/style.css">
 </head>
 
 <body>
-    <h1>About Me</h1>
-<h1>What's up! I'm Raquel Pereira.</h1>
 
-<p>Welcome to my little corner of the internet! This is where I get to share a little about myself, the things I enjoy, and some of my favorite interests.</p>
+<header class="site-header">
+    <a href="#top" class="logo-link">
+        <img src="images/logo/logo.svg" alt="Raquel Pereira logo" class="site-logo">
+    </a>
+
+    <button class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="main-navigation">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<nav class="navbar" id="main-navigation">
+    <a href="#bio">Bio</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#lit">Blog</a>
+    <a href="#contact">Contact Me</a>
+</nav>
+
+</header>
+
+<main id="top">
+
+<section class="intro">
+    <p class="intro-label">PERSONAL PORTFOLIO</p>
+    <h1>Raquel Pereira</h1>
+    <p class="intro-description">
+       My name is Raquel Pereira, and I am a student at Raritan Valley Community College studying Health Science Education. I created this website to introduce myself, share my interests, and showcase the skills I have developed through my Web Page Development coursework. As I continue my education, I hope to pursue a career as an Ultrasound Technologist.
+    </p>
+</section>
 
 <section id="bio">
     <h2>A Little About Me</h2>
 
     <p>
-        I'm Raquel, and I wanted this website to be a place where my personality
-        and interests could come together. I enjoy discovering new things,
-        spending time with the people closest to me, and finding little ways
-        to express myself. Music is also a big part of my everyday life, which
+        I am drawn to discovering new things,
+        spending time with the people closest to me, and finding slight ways
+        to express myself in matters like music. Music is such an extensive part of my life, which
         is why I included a section dedicated to the songs I keep coming back
-        to. If you make it to THE ROTATION, just remember: don't touch the aux.
+        to. If you make it to THE ROTATION, just remember, don't touch the aux IYKYK.
     </p>
 
     <p>
-        I also enjoy sharing things I love with the people around me. Whether
-        it's making something homemade, finding a unique thrift-store piece,
-        or putting someone onto a song, I like having little interests that
-        make everyday life more enjoyable. This website brings some of those
+        I also find fulfillment in sharing things I love with the people around me. Whether
+        it's making something homemade, finding a unique thrift store piece,
+        or putting someone onto a song. This website brings some of those
         interests together in one place.
     </p>
 </section>
 
 <section id="hobbies">
-    <h2>Things I Enjoy</h2>
+    <h2>Things I Dabble in</h2>
 
     <h3>Baking</h3>
     <p>
-        Baking is one of my favorite ways to spend my free time. I especially
-        enjoy making desserts from Brazil, including pavê and brigadeiro.
-        I love having those familiar flavors around, but I'm also always open
-        to trying something different. Sometimes I ask my boyfriend, friends,
+        Being in the kitchen is one of my favorite ways to spend my free time. I have an interest in culinary arts, and I especially
+        appreciate making desserts from Brasil including pavê and brigadeiro.
+        I love having those familiar traditions around. Sometimes I ask my boyfriend, friends,
         or family what they want me to make. Chocolate chip cookies and
         Dubai chocolate brownies are a couple of the requests I've enjoyed
-        making. I like that baking gives me a chance to make something that
+        making and eating! I like that baking gives me a chance to make something that
         other people can enjoy too.
     </p>
 
     <h3>Thrifting</h3>
     <p>
-        Another hobby of mine is thrifting. I especially look for vintage
-        purses, jeans, and other pieces that have their own character.
-        I enjoy finding things that feel different from what I see everywhere
-        else. You never really know what you're going to find, which makes
-        looking through thrift stores part of the fun. I like the idea of
+        Another hobby of mine is fashion and personal style. I especially look for vintage
+        purses, jeans, and other pieces that have their own character when shopping.
+        I enjoy discovering different trends that contrast what I see everywhere
+        else. You never really know what you'll find which makes
+        looking through thrift stores part of the experience. I value the idea of
         finding something unique and giving it a place in my own style.
     </p>
+    <h3>Hiking</h3>
+<p>
+    I also enjoy spending my time outdoors and going on hikes whenever I get the chance.
+    I like exploring different trails, enjoying the scenery and fresh air as well.
+    Being outside gives me a chance to break away from my usual routine and experience
+    different places. It’s something I genuinely enjoy, especially when I get to discover
+    somewhere new.
+</p>
 </section>
 
-<img src="images/hobby.jpg"
-     alt="Raquel and her siblings sledding together"
+<!-- Profile Card -->
+<section class="profile-card">
+    <img src="images/linkedin-profile.png"
+     alt="Raquel's professional profile portrait"
      class="profile-photo">
 
-    <p>I enjoy baking and thrifting in my free time.</p>
+
+
+    <div class="profile-details">
+        <p class="profile-label">INFO</p>
+        <h2>Raquel Pereira</h2>
+        <p>Lebanon, New Jersey</p>
+        <div class="profile-divider"></div>
+        <p>Raritan Valley Community College</p>
+        <p>Health Science Education</p>
+        <p class="career-goal">Future Ultrasound Technologist</p>
+    </div>
+</section>
+<!-- End Profile Card -->
+
+    
+<!-- Photo Gallery -->
+<section id="gallery">
+    <h2>A Few of My Most Adored Memories</h2>
+
+    <div class="gallery-grid">
+        <figure>
+            <img src="images/arcade.jpg" alt="Playing arcade basketball with my family">
+            <figcaption>Family memories</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/thrifting.jpg" alt="Vintage Coach purse found while thrifting">
+            <figcaption>Thrift finds</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/pave.jpg" alt="Homemade Brazilian pavê dessert">
+            <figcaption>A taste of Brazil</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/baking.jpg" alt="Brigadeiros and chocolate chip cookies">
+            <figcaption>Homemade treats</figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/charlie.jpg" alt="My French bulldog Charlie">
+            <figcaption>Charlie</figcaption>
+        </figure>
+        <figure>
+            <img src="images/hiking.png" alt="Enjoying a hiking adventure outdoors">
+            <figcaption>Hiking adventures</figcaption>
+        </figure>
+    </div>
+</section>
+
 <section id="music">
     <h2>THE ROTATION</h2>
 
     <p>
-    Don't touch the aux. These are some of the songs that stay
-    in my rotation, whether I've been playing them all week or
+    These are some of the songs that stay
+    on my soundtrack, whether I've been playing them all week or
     just keep coming back to them.
 </p>
 
@@ -97,70 +184,85 @@
         </thead>
 
         <tbody>
-            <tr>
-                <td>Daniel Caesar — Get You</td>
-                <td>2017</td>
-                <td>Canada</td>
-                <td>R&B / Soul</td>
-                <td>10/10 — Smooth vocals</td>
-            </tr>
-            <tr>
-                <td>Lil Yachty — One Night</td>
-                <td>2016</td>
-                <td>United States</td>
-                <td>Hip-Hop</td>
-                <td>9/10 — Catchy sound</td>
-            </tr>
-            <tr>
-                <td>Ice Spice — Munch</td>
-                <td>2022</td>
-                <td>United States</td>
-                <td>Drill / Rap</td>
-                <td>8/10 — Unique energy</td>
-            </tr>
-            <tr>
-                <td>Cardi B — Bodak Yellow</td>
-                <td>2017</td>
-                <td>United States</td>
-                <td>Hip-Hop</td>
-                <td>9/10 — Strong beat</td>
-            </tr>
-            <tr>
-                <td>Drake — Passionfruit</td>
-                <td>2017</td>
-                <td>Canada</td>
-                <td>R&B / Dancehall</td>
-                <td>10/10 — Relaxed vibe</td>
-            </tr>
-            <tr>
-                <td>SZA — Snooze</td>
-                <td>2022</td>
-                <td>United States</td>
-                <td>R&B</td>
-                <td>10/10 — Great vocals</td>
-            </tr>
-            <tr>
-                <td>The Weeknd — Die For You</td>
-                <td>2016</td>
-                <td>Canada</td>
-                <td>R&B / Pop</td>
-                <td>9/10 — Memorable melody</td>
-            </tr>
-            <tr>
-                <td>Travis Scott — goosebumps</td>
-                <td>2016</td>
-                <td>United States</td>
-                <td>Hip-Hop / Trap</td>
-                <td>9/10 — Atmospheric sound</td>
-            </tr>
-            <tr>
-                <td>Don Toliver — No Idea</td>
-                <td>2019</td>
-                <td>United States</td>
-                <td>Rap / R&B</td>
-                <td>9/10 — Distinctive sound</td>
-            </tr>
-        </tbody>
+    <tr>
+        <td>Daniel Caesar — Get You</td>
+        <td>2017</td>
+        <td>Canada</td>
+        <td>R&B / Soul</td>
+        <td>10/10 — Smooth vocals</td>
+    </tr>
+    <tr>
+        <td>Keyshia Cole — Love</td>
+        <td>2005</td>
+        <td>United States</td>
+        <td>R&B / Soul</td>
+        <td>10/10 — R&B classic</td>
+    </tr>
+    <tr>
+        <td>50 Cent — Window Shopper</td>
+        <td>2005</td>
+        <td>United States</td>
+        <td>Hip-Hop</td>
+        <td>9/10 — Throwback energy</td>
+    </tr>
+    <tr>
+        <td>Fugees — Killing Me Softly</td>
+        <td>1996</td>
+        <td>United States</td>
+        <td>Hip-Hop / Soul</td>
+        <td>10/10 — Timeless sound</td>
+    </tr>
+    <tr>
+        <td>Twista — Overnight Celebrity</td>
+        <td>2004</td>
+        <td>United States</td>
+        <td>Hip-Hop</td>
+        <td>9/10 — Iconic flow</td>
+    </tr>
+    <tr>
+        <td>Kendrick Lamar — Swimming Pools (Drank)</td>
+        <td>2012</td>
+        <td>United States</td>
+        <td>Hip-Hop</td>
+        <td>9/10 — Catchy production</td>
+    </tr>
+    <tr>
+        <td>SZA — Normal Girl</td>
+        <td>2017</td>
+        <td>United States</td>
+        <td>Alternative R&B</td>
+        <td>10/10 — Dreamy sound</td>
+    </tr>
+    <tr>
+        <td>The Weeknd — Coming Down</td>
+        <td>2011</td>
+        <td>Canada</td>
+        <td>Alternative R&B</td>
+        <td>9/10 — Dark atmosphere</td>
+    </tr>
+    <tr>
+        <td>Rihanna — James Joint</td>
+        <td>2016</td>
+        <td>Barbados</td>
+        <td>R&B</td>
+        <td>9/10 — Laid-back vibe</td>
+    </tr>
+    <tr>
+        <td>Akon — I Wanna Love You</td>
+        <td>2006</td>
+        <td>United States</td>
+        <td>Hip-Hop / R&B</td>
+        <td>9/10 — Throwback favorite</td>
+    </tr>
+    <tr>
+        <td>Boohavinn — ON DA FLO</td>
+        <td>2026</td>
+        <td>United States</td>
+        <td>Underground Rap</td>
+        <td>10/10 — Breakout track</td>
+    </tr>
+</tbody>
+
     </table>
 </section>
 
@@ -169,10 +271,281 @@
             Visit RVCC
         </a>
     </p>
+    <!-- CSS Clipping and Masking Blog -->
+<section id="lit" class="blog-section">
+
+    <article class="blog-article">
+
+        <p class="blog-label">WEB DESIGN & CSS</p>
+
+        <h2>Beyond the Rectangle: Exploring CSS Clipping and Masking</h2>
+
+        <p class="blog-intro">
+            Images do not always have to fit inside a traditional square
+            or rectangle. CSS clipping and masking give web designers
+            more creative ways to display images and create interesting
+            visual effects.
+        </p>
+
+        <h3>What Are CSS Clipping and Masking?</h3>
+
+        <p>
+            When building a website, images are usually displayed in
+            rectangular spaces. While this is a simple and familiar
+            layout, web designers sometimes want to experiment with
+            different shapes and effects. CSS clipping and masking
+            make this possible without having to edit the original
+            image file.
+        </p>
+
+        <p>
+            CSS clipping controls which parts of an element remain
+            visible. Anything outside the clipping shape is hidden.
+            CSS masking works differently because it uses areas of
+            transparency and visibility to control how much of an
+            element can be seen. Both techniques can change the
+            appearance of images and other elements directly through
+            CSS.
+        </p>
+
+        <h3>Getting Creative With clip-path</h3>
+
+        <p>
+            One of the most useful CSS properties for this technique
+            is <code>clip-path</code>. It allows designers to create
+            shapes such as circles, ellipses, polygons, and other
+            custom designs. For example, a rectangular photograph
+            can be displayed as a circle or triangle instead.
+        </p>
+
+        <p>
+            A basic example is using <code>circle()</code> to create
+            a circular image. Another option is
+            <code>polygon()</code>, which allows specific points to
+            be selected to create shapes with multiple sides.
+            This gives designers more control over how images appear
+            on a page.
+        </p>
+
+        <pre><code>/* Circular image */
+.circle-image {
+    clip-path: circle(50%);
+}
+
+/* Diamond-shaped image */
+.diamond-image {
+    clip-path: polygon(
+        50% 0,
+        100% 50%,
+        50% 100%,
+        0 50%
+    );
+}</code></pre>
+<p>
+    Clipping is especially useful when a designer wants a clear,
+    defined shape. The shape determines exactly which areas of an
+    image can be seen, while the rest of the image is hidden.
+    For instance, a circle can draw attention to the center of a
+    photograph, while a polygon can create a more unusual layout.
+    The original image stays the same, so the effect can be changed
+    later by adjusting the CSS instead of editing the photograph
+    itself. This separation between the image and its presentation
+    makes CSS a flexible design tool.
+</p>
+
+<p>
+    The size and position of a clipping shape can also be adjusted.
+    This matters because the most important part of a photograph
+    should remain visible. A shape that looks interesting on a
+    desktop screen might need to be adjusted on a smaller phone
+    screen. Designers should preview their work at different sizes
+    to make sure the result still looks balanced.
+</p>
+
+        <h3>Understanding CSS Masking</h3>
+
+        <p>
+            Masking offers another way to control the visibility
+            of an element. Instead of simply cutting an element
+            into a shape, a mask can use transparency to create
+            softer transitions and fading effects. For example,
+            a photograph could gradually fade toward one edge
+            instead of ending with a sharp border.
+        </p>
+
+        <p>
+            The <code>mask-image</code> property can use an image
+            or a gradient as a mask. This makes it possible to
+            experiment with how much of a photograph is visible.
+            Designers can use this technique for backgrounds,
+            banners, and other visual elements where a softer
+            appearance is preferred.
+        </p>
+
+        <pre><code>/* Fading image effect */
+.fade-image {
+    mask-image: linear-gradient(
+        to right,
+        black,
+        transparent
+    );
+}</code></pre>
+<p>
+    One important difference between clipping and masking is how
+    they handle visibility. Clipping creates a defined boundary,
+    while masking can create gradual changes in transparency.
+    A gradient mask can make one side of a photograph slowly
+    disappear into the background. This can be useful when
+    combining images with text or creating a banner that blends
+    into the rest of a webpage.
+</p>
+
+<p>
+    Masks can also be adjusted with different gradient directions
+    and color stops. For example, a designer could make an image
+    fade from left to right, from top to bottom, or even from
+    the center outward. These options allow for different visual
+    results without needing several edited copies of the same
+    photograph. The effect is controlled through CSS, making it
+    easier to experiment with different styles.
+</p>
+
+        <h3>Where Can These Techniques Be Used?</h3>
+
+        <p>
+            Clipping and masking can be useful in many different
+            types of websites. A photography portfolio might use
+            circular or geometric image shapes to make a gallery
+            more interesting. A fashion website could use angled
+            images to create a more editorial appearance. Even
+            a personal website can use these techniques to give
+            its photographs a little more character.
+        </p>
+
+        <p>
+            For example, I could use clipping on one of the hiking
+            photographs in my own gallery to give it a different
+            shape. This would change how the picture is presented
+            without changing the original photograph. It is a
+            simple way to experiment with design while keeping
+            the same image.
+        </p>
+
+        <h3>Things to Keep in Mind</h3>
+
+        <p>
+            Although these properties offer creative possibilities,
+            they should be used thoughtfully. A design should still
+            be easy to navigate and understand. Important parts of
+            an image should not be hidden by a clipping shape, and
+            decorative effects should not make text difficult to
+            read.
+        </p>
+
+        <p>
+            It is also important to consider browser compatibility.
+            Modern browsers support many clipping and masking
+            features, but individual properties and effects can
+            behave differently depending on the browser. Testing
+            a website on different screen sizes and browsers
+            helps make sure the design works as expected.
+        </p>
+<p>
+    Accessibility is another consideration when using these effects.
+    If an image communicates important information, its meaning
+    should not depend only on its shape or visual appearance.
+    Adding descriptive alt text helps people using screen readers
+    understand what an image represents. Designers should also
+    avoid using clipping or masking in ways that remove important
+    information from view.
+</p>
+
+<p>
+    Responsive design is just as important. An image may look
+    balanced on a large monitor but appear too small or awkward
+    on a phone. CSS media queries can help adjust image sizes
+    and effects for different screen widths. Testing these
+    changes helps create a consistent experience across devices.
+</p>
+<h3>Visual Examples: Clipping and Masking in Action</h3>
+
+<p>
+    The examples below show how CSS can change the appearance
+    of the same photograph in different ways. The first image
+    uses a circular clipping shape, the second uses a diamond
+    shape, and the third uses a gradient mask to create a fading
+    effect. Each example uses CSS rather than a separately edited
+    photograph.
+</p>
+
+<div class="css-demo-gallery">
+
+    <figure>
+        <img src="images/hiking.png"
+             alt="Hiking photograph displayed in a circular shape"
+             class="demo-circle">
+        <figcaption>Circle clipping</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/hiking.png"
+             alt="Hiking photograph displayed in a diamond shape"
+             class="demo-diamond">
+        <figcaption>Diamond clipping</figcaption>
+    </figure>
+
+    <figure>
+        <img src="images/hiking.png"
+             alt="Hiking photograph with a gradual fading effect"
+             class="demo-fade">
+        <figcaption>Gradient masking</figcaption>
+    </figure>
+
+</div>
+
+        <h3>Final Thoughts</h3>
+
+        <p>
+            Learning about CSS clipping and masking showed me
+            that web design can go beyond arranging content
+            into standard boxes. Small changes to the shape
+            and visibility of an image can make a website feel
+            more creative and intentional. These techniques
+            are useful examples of how CSS can influence both
+            the appearance and presentation of a website.
+        </p>
+
+        <h3>Research & References</h3>
+
+        <ul class="blog-references">
+            <li>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/clip-path"
+                   target="_blank" rel="noopener noreferrer">
+                    MDN Web Docs — clip-path
+                </a>
+            </li>
+            <li>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/mask-image"
+                   target="_blank" rel="noopener noreferrer">
+                    MDN Web Docs — mask-image
+                </a>
+            </li>
+            <li>
+                <a href="https://www.w3.org/TR/css-masking-1/"
+                   target="_blank" rel="noopener noreferrer">
+                    W3C — CSS Masking Module Level 1
+                </a>
+            </li>
+        </ul>
+
+    </article>
+
+</section>
+<!-- End CSS Clipping and Masking Blog -->
 <!-- Contact Form -->
 <section id="contact">
     <h2>Contact Me</h2>
-    <p>Have a question or want to get in touch? Send me a message below!</p>
+    <p>Have a question or want to get in touch? Send me a message below!!</p>
 
 
     <form action="https://api.web3forms.com/submit" method="POST">
@@ -244,12 +617,34 @@
 </section>
 <!-- End Contact Form -->
 <!-- End Contact Form -->
-
+</main>
 <footer>
     <p>Created by Raquel | Copyright 2026</p>
 </footer>
 
 <script src="https://web3forms.com/client/script.js" async defer></script>
+<script>
+const menuToggle = document.querySelector(".menu-toggle");
+const navbar = document.querySelector(".navbar");
+
+menuToggle.addEventListener("click", function () {
+    const isOpen = navbar.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+});
+
+navbar.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        navbar.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+    });
+});
+</script>
 
 </body>
 </html>
